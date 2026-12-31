@@ -666,7 +666,7 @@ const OutdoorPhotographyScreen = () => {
     <View
     style={{
       marginTop: hp(48),
-      marginHorizontal: wp(17),
+      marginHorizontal: wp(18),
       flexDirection: "row",
       alignItems: "center",
       justifyContent:'space-between'

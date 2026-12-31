@@ -82,7 +82,7 @@ const CheckBoxComponent = ({ children }) => {
       </TouchableOpacity>
 
       {/* Label */}
-      <View style={{ marginLeft: wp(10), flexShrink: 1 }}>
+      <View style={{ marginLeft: wp(0), flexShrink: 1 }}>
         {children}
       </View>
     </View>
@@ -95,7 +95,7 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: 'row',
     alignItems: 'flex-start', // ✅ top-align checkbox with multi-line text
-    marginVertical: hp(5),
+    // marginVertical: hp(5),
   },
   checkboxBase: {
     width: 16,

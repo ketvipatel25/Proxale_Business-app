@@ -262,7 +262,7 @@ const ProfileScreen = ()=>{
   {/* 6️⃣ Reviews */}
   <TouchableOpacity
     activeOpacity={0.7}
-    onPress={() => navigation.navigate("ReviewsScreen")}
+    onPress={() => navigation.navigate("BusinessReviewScreen")}
     style={{ alignItems: "center" }}
   >
     <View
@@ -292,7 +292,7 @@ const ProfileScreen = ()=>{
   {/* 7️⃣ Saved */}
   <TouchableOpacity
     activeOpacity={0.7}
-    onPress={() => navigation.navigate("SavedScreen")}
+    onPress={() => navigation.navigate("BusinessSavedScreen")}
     style={{ alignItems: "center" }}
   >
     <View

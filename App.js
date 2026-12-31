@@ -33,6 +33,14 @@ import BusinessProfileScreen from './src/screens/BusinessProfileScreen';
 import CustomerProfileScreen from './src/screens/CustomerProfileScreen';
 import CustomerSettingScreen from './src/screens/CustomerSettingScreen';
 import CustomerModifyProfileScreen from './src/screens/CustomerMofiyProfileScreen';
+import CustomerLoginDetailsScreen from './src/screens/CustomerLoginDetailsScreen';
+import CustomerPrivacySetting from './src/screens/CustomerPrivacySetting';
+import CustomerEmailAlertScreen from './src/screens/CustomerEmailAlertScreen';
+import CustomerReviewScreen from './src/screens/CustomerReviewScreen';
+import CustomerSavedScreen from './src/screens/CustomerSavedScreen';
+import CustomerAddress from './src/screens/CustomerAddressScreen';
+import BusinessReviewScreen from './src/screens/BusinessReviewScreen';
+import BusinessSavedScreen from './src/screens/BusinessSavedScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -198,14 +206,18 @@ export default function App() {
   component={CustomerOrderScreem} 
   options={{ headerShown: false }} 
 /> */}
-<Stack.Screen 
-  name="CustomerModifyProfileScreen" 
-  component={CustomerModifyProfileScreen} 
-  options={{ headerShown: false }} 
-/>
+<Stack.Screen  name="CustomerModifyProfileScreen" 
+component={CustomerModifyProfileScreen} options={{ headerShown: false }} />
 
+<Stack.Screen name="CustomerLoginDetailsScreen"component={CustomerLoginDetailsScreen}options={{headerShown:false }}/>
+<Stack.Screen name="CustomerPrivacySetting" component={CustomerPrivacySetting} options={{ headerShown: false }} />
+<Stack.Screen name="CustomerEmailAlertScreen" component={CustomerEmailAlertScreen}  options={{ headerShown:false }}/>
+<Stack.Screen name="CustomerReviewScreen"  component={CustomerReviewScreen}  options={{ headerShown: false }}/>
+<Stack.Screen name="CustomerSavedScreen"  component={CustomerSavedScreen}  options={{ headerShown: false }} />
+<Stack.Screen name="CustomerAddress"  component={CustomerAddress}  options={{ headerShown: false }} />
+<Stack.Screen name="BusinessReviewScreen"  component={BusinessReviewScreen}  options={{ headerShown: false }} />
+<Stack.Screen name="BusinessSavedScreen"  component={BusinessSavedScreen}  options={{ headerShown: false }} />
 </Stack.Navigator>
-
-    </NavigationContainer>
+</NavigationContainer>
   );
 }

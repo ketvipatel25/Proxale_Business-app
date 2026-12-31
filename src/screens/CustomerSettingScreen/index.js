@@ -98,7 +98,7 @@ const CustomerSettingScreen = () => {
               {/* 2️⃣ Reviews */}
               <TouchableOpacity
               activeOpacity={0.7}
-              // onPress={() => navigation.navigate("OrdersScreen")}
+              onPress={() => navigation.navigate("CustomerReviewScreen")}
               style={{ alignItems: "center" }}
               >
               <View
@@ -132,7 +132,7 @@ const CustomerSettingScreen = () => {
               {/* 3️⃣ Saved */}
               <TouchableOpacity
                 activeOpacity={0.7}
-                onPress={() => navigation.navigate("ListingScreen")}
+                onPress={() => navigation.navigate("CustomerSavedScreen")}
                 style={{ alignItems: "center" }}
               >
                 <View
@@ -162,7 +162,7 @@ const CustomerSettingScreen = () => {
               {/* 4️⃣ Address */}
               <TouchableOpacity
                 activeOpacity={0.7}
-                // onPress={() => navigation.navigate("PaymentScreen")}
+                onPress={() => navigation.navigate("CustomerAddress")}
                 style={{ alignItems: "center" }}
               >
                 <View
@@ -241,7 +241,7 @@ const CustomerSettingScreen = () => {
             </TouchableOpacity>
             
             
-            <TouchableOpacity onPress={()=>navigation.navigate("LoginDetails")}>
+            <TouchableOpacity onPress={()=>navigation.navigate("CustomerLoginDetailsScreen")}>
             <View style={{
               flexDirection:"row",
               alignItems:"center",
@@ -263,7 +263,7 @@ const CustomerSettingScreen = () => {
             </View>
             </TouchableOpacity>
             
-            <TouchableOpacity onPress={()=>navigation.navigate("PrivacySettings")}>
+            <TouchableOpacity onPress={()=>navigation.navigate("CustomerPrivacySetting")}>
             <View style={{
               flexDirection:"row",
               alignItems:"center",
@@ -284,7 +284,7 @@ const CustomerSettingScreen = () => {
             </View>
             </TouchableOpacity>
             
-            <TouchableOpacity onPress={()=>navigation.navigate("Notification")}>
+            <TouchableOpacity onPress={()=>navigation.navigate("CustomerEmailAlertScreen")}>
             <View style={{
               flexDirection:"row",
               alignItems:"center",

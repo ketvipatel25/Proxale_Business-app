@@ -35,8 +35,8 @@ const SummaryScreen = () => {
 
       {/* Center text */}
       <Text style={{
-        fontSize: fontSize(14),
-        fontFamily:fontFamily.poppins400,
+        fontSize: fontSize(16),
+        fontFamily:fontFamily.poppins500,
         color: "#000000"
       }}>
         Summary
@@ -584,28 +584,87 @@ const SummaryScreen = () => {
   </Text>
 </View>
 
-<View style={{ marginHorizontal: wp(18), marginTop: hp(23) }}>
-  <CheckBoxComponent>
-    <Text style={{ fontSize: fontSize(14),fontFamily:fontFamily.poppins400,
-      // textAlignVertical:"center",
-      // includeFontPadding:false, 
-      color: '#000000'}}>
-      Yes, I accept to Proxale{" "}
-      <Text style={{ fontFamily:fontFamily.poppins500, color: '#8225AF'}}>
-        Terms & Policies
-      </Text>
-      <Text style={{ fontFamily:fontFamily.poppins500, color: '#FF0000',}}>
-        *
-      </Text>
-    </Text>
-  </CheckBoxComponent>
 
-  <CheckBoxComponent>
-    <Text style={{ fontSize: fontSize(14),  fontFamily:fontFamily.poppins400,color: '#000000', }}>
-      Yes, I would like to receive emails about{"\n"}offers and discounts.
-    </Text>
-  </CheckBoxComponent>
+
+<View style={{
+  marginLeft:wp(19),
+  marginTop:hp(21),
+  flexDirection:"row",
+  alignItems:"center"
+}}>
+   <CheckBoxComponent/>
+<View
+  style={{
+    flexDirection: "row",
+    alignItems: "center",
+    marginLeft:wp(21),
+   
+  }}
+>
+  <Text
+    style={{
+      color: "#000000",
+      fontSize: fontSize(14),
+      fontFamily: fontFamily.poppins400,
+      textAlignVertical:"center",
+      includeFontPadding:false
+    }}
+  >
+    Yes, I accept to Proxale{" "}
+  </Text>
+
+  <Text
+    style={{
+      color: "#8225AF",
+      fontSize: fontSize(14),
+      fontFamily: fontFamily.poppins400,
+       textAlignVertical:"center",
+      includeFontPadding:false
+      // textDecorationLine: "underline", // optional if you want link style
+    }}
+  >
+    Terms & Policies
+  </Text>
+
+  <Text
+    style={{
+      color: "#FF0000",
+      fontSize: fontSize(14),
+      fontFamily: fontFamily.poppins400,
+       textAlignVertical:"center",
+      includeFontPadding:false
+    }}
+  >
+    *
+  </Text>
 </View>
+</View>
+<View
+  style={{
+    marginLeft: wp(19),
+    marginTop: hp(21),
+    flexDirection: "row",
+    alignItems: "flex-start", // 👈 key change
+  }}
+>
+ <CheckBoxComponent/>
+
+  <Text
+    style={{
+      marginLeft:wp(21),
+      color: "#000000",
+      fontSize: fontSize(14),
+      fontFamily: fontFamily.poppins400,
+      flexShrink: 1,
+      flexWrap: "wrap",
+      lineHeight: fontSize(18), // 👈 add lineHeight for proper spacing
+    }}
+  >
+    Yes, I would like to receive emails about{"\n"}offers and discounts.
+  </Text>
+</View>
+
+
 
 <View style={{
   marginTop:hp(26),
